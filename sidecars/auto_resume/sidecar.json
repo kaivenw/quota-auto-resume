@@ -1,0 +1,21 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "额度重置自动续跑",
+  "description": "轻量监听因 429 额度上限中断的会话，在重置倒计时结束后自动唤醒原会话续跑；彻底无额度或人工接管时自动暂停。",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "自动续跑",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "额度自动续跑"
+      }
+    ]
+  }
+}

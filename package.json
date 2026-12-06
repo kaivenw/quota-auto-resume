@@ -1,0 +1,23 @@
+{
+  "name": "quota-auto-resume",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Antigravity plugin that automatically resumes conversations after HTTP 429 quota resets, with total-exhaustion protection and a sidebar countdown panel.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/core.test.mjs",
+    "check": "node --check lib/core.mjs && node --check hooks/on-stop.mjs && node --check sidecars/auto_resume/main.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "quota",
+    "auto-resume",
+    "rate-limit",
+    "sidecar"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaivenw/quota-auto-resume.git"
+  }
+}

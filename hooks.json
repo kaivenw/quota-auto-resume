@@ -1,0 +1,11 @@
+{
+  "quota-auto-resume-stop": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "sh -c 'NODE=$(command -v node || echo /opt/homebrew/bin/node); exec \"$NODE\" ./hooks/on-stop.mjs'",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "quota_auto_resume_sidecar",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Background watchdog & Aux Pane UI for quota auto-resume"
+}

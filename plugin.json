@@ -1,0 +1,13 @@
+{
+  "name": "quota-auto-resume",
+  "displayName": "额度重置自动续跑",
+  "description": "任务因 429 额度上限中断时自动捕获重置倒计时，在额度恢复后唤醒原会话继续执行，并在彻底无额度或手动接管时自动暂停。",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/kaivenw/quota-auto-resume",
+  "suggestedPrompts": [
+    "查看当前正在等待额度重置自动续跑的任务列表",
+    "暂停或取消某个会话的额度自动续跑",
+    "检查额度自动续跑插件的最近事件日志"
+  ]
+}
